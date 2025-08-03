@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22.263" height="26.25" viewBox="0 0 22.263 26.25">
+    <g data-name="Group 7943">
+        <path d="m18.958 11.384-1.583-5.7a7.767 7.767 0 0 0-15.064.395l-1.226 5.516a4.166 4.166 0 0 0 4.067 5.07h.928a4.166 4.166 0 0 0 8.166 0h.7a4.166 4.166 0 0 0 4.015-5.281zm-8.795 6.948a2.5 2.5 0 0 1-2.346-1.666h4.693a2.5 2.5 0 0 1-2.346 1.666zm6.771-4.32a2.481 2.481 0 0 1-1.99.988H5.152a2.5 2.5 0 0 1-2.44-3.042l1.225-5.514a6.1 6.1 0 0 1 11.832-.31l1.583 5.7a2.481 2.481 0 0 1-.418 2.181z" transform="translate(-.723 5.998)" style="stroke-width:.5px;stroke:#fff"/>
+        <g data-name="Ellipse 42" transform="translate(8.263 1)" style="fill:#b867d1;stroke:#fff">
+            <circle cx="7" cy="7" r="7" style="stroke:none"/>
+            <circle cx="7" cy="7" r="6.5" style="fill:none"/>
+        </g>
+        <text data-name="1" transform="translate(16.263 11)" style="fill:#fff;font-size:10px;font-family:IRANSansFaNum,'IRANSans\(FaNum\)'"><tspan x="-3.165" y="0">1</tspan></text>
+    </g>
+</svg>

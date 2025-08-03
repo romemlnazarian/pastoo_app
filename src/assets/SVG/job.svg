@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="46" viewBox="0 0 45 46">
+    <defs>
+        <style>
+            .cls-2{fill:#8c69eb}
+        </style>
+    </defs>
+    <g id="Group_7912" data-name="Group 7912" transform="translate(-218 -258)">
+        <rect id="Rectangle_348" data-name="Rectangle 348" width="45" height="46" rx="11" transform="translate(218 258)" style="opacity:.1;fill:#8c69eb"/>
+        <g id="suitcase" transform="translate(229 269)">
+            <path id="Path_4925" data-name="Path 4925" class="cls-2" d="M15 6.5a1 1 0 0 1-1-1V4h-4v1.5a1 1 0 0 1-2 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5a1 1 0 0 1-1 1z"/>
+            <path id="Path_4926" data-name="Path 4926" class="cls-2" d="M12.71 15.38a2.06 2.06 0 0 1-.71.12 2.191 2.191 0 0 1-.77-.14L0 11.62v7.63A2.748 2.748 0 0 0 2.75 22h18.5A2.748 2.748 0 0 0 24 19.25v-7.63z"/>
+            <path id="Path_4927" data-name="Path 4927" class="cls-2" d="M24 7.75v2.29l-11.76 3.92a.74.74 0 0 1-.48 0L0 10.04V7.75A2.748 2.748 0 0 1 2.75 5h18.5A2.748 2.748 0 0 1 24 7.75z"/>
+        </g>
+    </g>
+</svg>

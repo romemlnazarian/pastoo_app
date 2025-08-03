@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "739923327727",
+    "project_id": "pastooapp",
+    "storage_bucket": "pastooapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739923327727:android:180fe1277797904b22b91a",
+        "android_client_info": {
+          "package_name": "com.pastooapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "739923327727-lcs63k6curfpkpoefgmltfeglv7j57co.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pastooapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "739923327727-7aqfdeju4sauhtmv3fp2nef03kgnsjuh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3bzCdx8TeoW4sOxleCXtRgFnFtQeE5xY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "739923327727-7aqfdeju4sauhtmv3fp2nef03kgnsjuh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

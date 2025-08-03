@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113.943" height="104.524" viewBox="0 0 113.943 104.524">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.189" y1="0.946" x2="0.869" y2="0.009" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#70519f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9867d2"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_9081" data-name="Group 9081" transform="translate(-130.529 -70.624)">
+    <g id="Group_9080" data-name="Group 9080">
+      <g id="Group_9079" data-name="Group 9079">
+        <g id="Group_9078" data-name="Group 9078">
+          <g id="Group_9077" data-name="Group 9077">
+            <g id="Group_9076" data-name="Group 9076">
+              <g id="Group_9075" data-name="Group 9075">
+                <g id="Group_9074" data-name="Group 9074">
+                  <g id="Group_9073" data-name="Group 9073">
+                    <g id="Group_9072" data-name="Group 9072">
+                      <g id="Group_9071" data-name="Group 9071">
+                        <g id="Group_9070" data-name="Group 9070">
+                          <g id="Group_9069" data-name="Group 9069">
+                            <g id="Group_9068" data-name="Group 9068">
+                              <g id="Group_9067" data-name="Group 9067">
+                                <g id="Group_9066" data-name="Group 9066">
+                                  <g id="Group_9065" data-name="Group 9065">
+                                    <g id="log-in" transform="translate(130.529 49.463)">
+                                      <path id="Path_43" data-name="Path 43" d="M1.089,89.545c3.883,38.472,65.076,37.2,93.648,30.325,18.353-4.414,19.494-13.235,19.162-32.047-.214-12.126.766-44.225-7.122-54.328C94.66,17.976,83.8,27.709,68.8,32.775c-19.247,6.5-26.747-5.1-45.06-4.758C-3.11,28.524-.915,69.689,1.089,89.545Z" transform="translate(0 -3.045)" fill="url(#linear-gradient)"/>
+                                      <g id="Group_322" data-name="Group 322" transform="translate(13.046 21.161)">
+                                        <g id="Group_320" data-name="Group 320" transform="translate(15.166 0)">
+                                          <g id="Group_313" data-name="Group 313">
+                                            <path id="Path_44" data-name="Path 44" d="M180.386,148.232H138.444a6.676,6.676,0,0,1-6.676-6.676V56.837a6.676,6.676,0,0,1,6.676-6.676h41.942a6.676,6.676,0,0,1,6.676,6.676v84.718A6.676,6.676,0,0,1,180.386,148.232Z" transform="translate(-130.655 -43.707)" fill="#70519f" opacity="0.1"/>
+                                            <path id="Path_45" data-name="Path 45" d="M180.386,124.232H138.444a6.676,6.676,0,0,1-6.676-6.676V32.837a6.676,6.676,0,0,1,6.676-6.676h41.942a6.676,6.676,0,0,1,6.676,6.676v84.718A6.676,6.676,0,0,1,180.386,124.232Z" transform="translate(-130.655 -25.048)" fill="#fff"/>
+                                            <path id="Path_46" data-name="Path 46" d="M131.77,69.07h55.294v78.972H131.77Z" transform="translate(-130.657 -58.408)" fill="#fff"/>
+                                            <path id="Path_49" data-name="Path 49" d="M176.5,121.457H134.557a7.8,7.8,0,0,1-7.789-7.789V28.95a7.8,7.8,0,0,1,7.789-7.789H176.5a7.8,7.8,0,0,1,7.789,7.789v84.718A7.8,7.8,0,0,1,176.5,121.457ZM134.557,23.386a5.57,5.57,0,0,0-5.564,5.564v84.718a5.57,5.57,0,0,0,5.564,5.564H176.5a5.57,5.57,0,0,0,5.564-5.564V28.95a5.57,5.57,0,0,0-5.564-5.564Z" transform="translate(-126.768 -21.161)" fill="#674798"/>
+                                            <g id="Group_312" data-name="Group 312" transform="translate(23.756 4.978)">
+                                              <path id="Path_50" data-name="Path 50" d="M242.411,45.756H234.63a1.113,1.113,0,1,1,0-2.225h7.781a1.113,1.113,0,1,1,0,2.225Z" transform="translate(-233.517 -43.531)" fill="#674798"/>
+                                            </g>
+                                            <path id="Path_51" data-name="Path 51" d="M294.037,44.64a1.113,1.113,0,1,1-1.113-1.113A1.113,1.113,0,0,1,294.037,44.64Z" transform="translate(-255.081 -38.55)" fill="#674798"/>
+                                          </g>
+                                        </g>
+                                        <g id="Group_321" data-name="Group 321" transform="translate(0 24.401)">
+                                          <path id="Path_59" data-name="Path 59" d="M427.059,322.279a3.18,3.18,0,1,1,3.18-3.181,3.184,3.184,0,0,1-3.18,3.181Zm0-4.136a.955.955,0,1,0,.955.955A.956.956,0,0,0,427.059,318.143Z" transform="translate(-342.592 -274.722)" fill="#70519f"/>
+                                          <path id="Path_60" data-name="Path 60" d="M61.8,357.046a3.181,3.181,0,1,1,3.18-3.181A3.184,3.184,0,0,1,61.8,357.046Zm0-4.136a.955.955,0,1,0,.955.955A.956.956,0,0,0,61.8,352.911Z" transform="translate(-58.621 -301.752)" fill="#70519f"/>
+                                          <path id="Path_61" data-name="Path 61" d="M77.177,315.988a3.181,3.181,0,1,1,3.181-3.18A3.184,3.184,0,0,1,77.177,315.988Zm0-4.136a.955.955,0,1,0,.955.955A.956.956,0,0,0,77.177,311.852Z" transform="translate(-70.575 -269.831)" fill="#70519f"/>
+                                          <path id="Path_62" data-name="Path 62" d="M414.731,368.191a1.113,1.113,0,0,1-1.113-1.113,1.337,1.337,0,0,0-1.335-1.335,1.113,1.113,0,0,1,0-2.225,1.337,1.337,0,0,0,1.335-1.335,1.113,1.113,0,1,1,2.225,0,1.337,1.337,0,0,0,1.335,1.335,1.113,1.113,0,1,1,0,2.225,1.337,1.337,0,0,0-1.335,1.335A1.113,1.113,0,0,1,414.731,368.191Z" transform="translate(-332.712 -309.826)" fill="#70519f"/>
+                                          <path id="Path_63" data-name="Path 63" d="M67.849,137.926a1.113,1.113,0,0,1-1.113-1.113,1.337,1.337,0,0,0-1.335-1.335,1.113,1.113,0,0,1,0-2.225,1.337,1.337,0,0,0,1.335-1.335,1.113,1.113,0,1,1,2.225,0,1.337,1.337,0,0,0,1.335,1.335,1.113,1.113,0,0,1,0,2.225,1.337,1.337,0,0,0-1.335,1.335A1.113,1.113,0,0,1,67.849,137.926Z" transform="translate(-63.027 -130.805)" fill="#70519f"/>
+                                        </g>
+                                      </g>
+                                      <path id="Path_64" data-name="Path 64" d="M196.68,109.973H178.44a2.264,2.264,0,0,1,0-4.529H196.68a2.264,2.264,0,1,1,0,4.529Z" transform="translate(-136.969 -65.526)" fill="#fff"/>
+                                    </g>
+                                  </g>
+                                  <g id="log-in_2_" data-name="log-in (2)" transform="translate(28.982 9.254)">
+                                    <g id="Group_346" data-name="Group 346" transform="translate(131.768 74.647)">
+                                      <g id="Group_344" data-name="Group 344" transform="translate(0 0)">
+                                        <g id="Group_338" data-name="Group 338">
+                                          <path id="Path_104" data-name="Path 104" d="M178.808,121.309h-40.58c-3.567,0-6.46-2.61-6.46-5.831V41.492c0-3.22,2.892-5.831,6.46-5.831h40.58c3.567,0,6.46,2.61,6.46,5.831v73.987C185.268,118.7,182.376,121.309,178.808,121.309Z" transform="translate(-131.768 -35.661)" fill="#9867d2"/>
+                                          <path id="Path_105" data-name="Path 105" d="M131.77,78.57h53.5v76.409h-53.5Z" transform="translate(-131.77 -78.57)" fill="#fff"/>
+                                          <path id="Path_106" data-name="Path 106" d="M185.269,78.57v34.116h-7.121a1.077,1.077,0,0,1-1.077-1.077v-6.836a4.306,4.306,0,0,0-4.306-4.306H144.274a4.306,4.306,0,0,0-4.306,4.306v6.836a1.077,1.077,0,0,1-1.077,1.077H131.77V78.57Z" transform="translate(-131.77 -78.57)" fill="#9867d2"/>
+                                        </g>
+                                        <path id="Path_110" data-name="Path 110" d="M217.289,308.589H197.416a3.413,3.413,0,1,1,0-6.825h19.873a3.413,3.413,0,1,1,0,6.825Z" transform="translate(-180.602 -253.705)" fill="#9867d2"/>
+                                        <path id="Path_111" data-name="Path 111" d="M217.289,357.454H197.416a3.413,3.413,0,1,1,0-6.825h19.873a3.413,3.413,0,1,1,0,6.825Z" transform="translate(-180.602 -292.049)" fill="#9867d2"/>
+                                        <g id="Group_339" data-name="Group 339" transform="translate(14.851 35.777)">
+                                          <path id="Path_112" data-name="Path 112" d="M201.817,244.727h21.644a1.077,1.077,0,0,1,0,2.153H201.817a1.077,1.077,0,1,1,0-2.153Z" transform="translate(-200.74 -244.727)" fill="#9867d2"/>
+                                        </g>
+                                        <g id="Group_340" data-name="Group 340" transform="translate(14.851 31.058)">
+                                          <path id="Path_113" data-name="Path 113" d="M201.817,222.812h21.644a1.077,1.077,0,0,1,0,2.153H201.817a1.077,1.077,0,1,1,0-2.153Z" transform="translate(-200.74 -222.812)" fill="#9867d2"/>
+                                        </g>
+                                        <g id="Group_341" data-name="Group 341" transform="translate(19.504 9.421)">
+                                          <circle id="Ellipse_5" data-name="Ellipse 5" cx="7.246" cy="7.246" r="7.246" fill="#fff"/>
+                                          <path id="Path_114" data-name="Path 114" d="M246.542,144.077a3.578,3.578,0,1,0-6.132,2.5,3.563,3.563,0,0,0-1.023,2.5v1.055a7.219,7.219,0,0,0,2.153.8v-1.858a1.424,1.424,0,0,1,2.849,0v1.858a7.219,7.219,0,0,0,2.153-.8v-1.055a3.556,3.556,0,0,0-1.025-2.5A3.565,3.565,0,0,0,246.542,144.077Zm-3.579,1.425a1.424,1.424,0,1,1,1.425-1.425A1.427,1.427,0,0,1,242.964,145.5Z" transform="translate(-235.718 -136.587)" fill="#674798"/>
+                                        </g>
+                                        <path id="Path_115" data-name="Path 115" d="M310.147,396.688a1.077,1.077,0,1,1-1.077-1.077A1.077,1.077,0,0,1,310.147,396.688Z" transform="translate(-270.048 -327.345)" fill="#674798"/>
+                                        <g id="Group_342" data-name="Group 342" transform="translate(42.221 4.024)">
+                                          <path id="Path_116" data-name="Path 116" d="M328.927,97.259h4.2a1.077,1.077,0,0,1,0,2.153h-4.2a1.077,1.077,0,0,1,0-2.153Z" transform="translate(-327.85 -97.259)" fill="#674798"/>
+                                        </g>
+                                        <g id="Group_343" data-name="Group 343" transform="translate(42.221 7.698)">
+                                          <path id="Path_117" data-name="Path 117" d="M328.927,114.322h4.2a1.077,1.077,0,0,1,0,2.153h-4.2a1.077,1.077,0,0,1,0-2.153Z" transform="translate(-327.85 -114.322)" fill="#674798"/>
+                                        </g>
+                                      </g>
+                                    </g>
+                                    <path id="Path_123" data-name="Path 123" d="M131.77,73.57h53.5v2.153h-53.5Z" transform="translate(-0.002)" fill="#674798"/>
+                                  </g>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

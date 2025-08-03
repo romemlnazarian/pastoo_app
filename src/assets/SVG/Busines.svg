@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="46" viewBox="0 0 45 46">
+    <defs>
+        <clipPath id="clip-path">
+            <path id="Rectangle_350" data-name="Rectangle 350" transform="translate(223 267)" style="stroke:#707070;fill:#d169eb" d="M0 0h24v24H0z"/>
+        </clipPath>
+        <style>
+            .cls-4{fill:#d169eb}
+        </style>
+    </defs>
+    <g id="Group_7911" data-name="Group 7911" transform="translate(-306 -258)">
+        <rect id="Rectangle_349" data-name="Rectangle 349" width="45" height="46" rx="11" transform="translate(306 258)" style="opacity:.1;fill:#d169eb"/>
+        <g id="Mask_Group_146" data-name="Mask Group 146" transform="translate(94 2)" style="clip-path:url(#clip-path)">
+            <g id="map" transform="translate(223 267)">
+                <g id="Group_1569" data-name="Group 1569">
+                    <g id="Group_1568" data-name="Group 1568">
+                        <path id="Path_4928" data-name="Path 4928" class="cls-4" d="M20 11a4 4 0 0 0-4 4c0 2.043 3.234 6.323 3.6 6.8a.5.5 0 0 0 .794 0c.369-.481 3.6-4.761 3.6-6.8A4 4 0 0 0 20 11zm0 5a1 1 0 1 1 1-1 1 1 0 0 1-1 1z"/>
+                        <path id="Path_4929" data-name="Path 4929" class="cls-4" d="m6.637 3.733-6-1.714A.5.5 0 0 0 0 2.5v15a.5.5 0 0 0 .363.481l6 1.714A.5.5 0 0 0 7 19.214v-15a.5.5 0 0 0-.363-.481z"/>
+                        <path id="Path_4930" data-name="Path 4930" class="cls-4" d="M13.8 2.386a.5.5 0 0 0-.438-.082l-5 1.429A.5.5 0 0 0 8 4.214v15a.5.5 0 0 0 .637.481l5-1.429a.5.5 0 0 0 .363-.48v-15a.5.5 0 0 0-.2-.4z"/>
+                        <path id="Path_4931" data-name="Path 4931" class="cls-4" d="M21.363 10.194A.5.5 0 0 0 22 9.713V4.5a.5.5 0 0 0-.363-.481l-6-1.714a.5.5 0 0 0-.637.481v9.062a.5.5 0 0 0 .349.477.489.489 0 0 0 .151.023.5.5 0 0 0 .409-.212 4.994 4.994 0 0 1 5.454-1.942z"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

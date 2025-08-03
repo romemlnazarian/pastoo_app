@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="46" viewBox="0 0 45 46">
+    <defs>
+        <clipPath id="clip-path">
+            <rect id="Rectangle_381" data-name="Rectangle 381" class="cls-1" width="24" height="24" rx="5" transform="translate(190 501)"/>
+        </clipPath>
+        <style>
+            .cls-1{fill:#69a9eb}
+        </style>
+    </defs>
+    <g id="Group_7917" data-name="Group 7917" transform="translate(-218 -381)">
+        <rect id="Rectangle_376" data-name="Rectangle 376" width="45" height="46" rx="11" transform="translate(218 381)" style="fill:#f0f6fd"/>
+        <g id="Mask_Group_155" data-name="Mask Group 155" transform="translate(39 -109)" style="clip-path:url(#clip-path)">
+            <g id="promotion" transform="translate(190 501)">
+                <g id="Group_1575" data-name="Group 1575">
+                    <g id="Group_1573" data-name="Group 1573">
+                        <path id="Path_4942" data-name="Path 4942" class="cls-1" d="M2.109 14.227H.7a.7.7 0 0 1-.7-.7V8.6a.7.7 0 0 1 .7-.7h1.409z"/>
+                    </g>
+                    <g id="Group_1574" data-name="Group 1574">
+                        <path id="Path_4943" data-name="Path 4943" class="cls-1" d="M7.031 22.078H4.922a.7.7 0 0 1-.7-.7v-4.456h3.512v4.453a.7.7 0 0 1-.703.703z"/>
+                    </g>
+                </g>
+                <g id="Group_1576" data-name="Group 1576">
+                    <path id="Path_4944" data-name="Path 4944" class="cls-1" d="M7.734 6.609H4.219a.7.7 0 0 0-.7.7v7.5a.7.7 0 0 0 .7.7h3.515z"/>
+                    <path id="Path_4945" data-name="Path 4945" class="cls-1" d="M20.89 2.05a.7.7 0 0 0-.872.048 18.035 18.035 0 0 1-10.877 4.48v8.968a18.035 18.035 0 0 1 10.878 4.48.7.7 0 0 0 .832.074.721.721 0 0 0 .337-.619V2.642a.719.719 0 0 0-.3-.592z"/>
+                </g>
+                <g id="Group_1577" data-name="Group 1577">
+                    <path id="Path_4946" data-name="Path 4946" class="cls-1" d="M22.594 8.252v5.621a3.512 3.512 0 0 0 0-5.621z"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

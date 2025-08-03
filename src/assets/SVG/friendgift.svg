@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <clipPath id="o4iorb0aka">
+            <path data-name="Rectangle 2784" transform="translate(.438 -.281)" style="stroke:#707070;fill:#9867d2" d="M0 0h16v16H0z"/>
+        </clipPath>
+    </defs>
+    <g data-name="Mask Group 17" transform="translate(-.438 .281)" style="clip-path:url(#o4iorb0aka)">
+        <g data-name="Group 4182">
+            <g data-name="Group 4181">
+                <path data-name="Path 8935" d="M14.793 13.842V21.1h.89v-7.571z" transform="translate(-6.039 -6.026)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4184">
+            <g data-name="Group 4183">
+                <path data-name="Path 8936" d="M4.949 16.285v4.1a1.318 1.318 0 0 0 1.344 1.288h3.129v-6.95z" transform="translate(-1.569 -6.595)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4186">
+            <g data-name="Group 4185">
+                <path data-name="Path 8937" d="M18.074 13.125v7.784h3.136a1.313 1.313 0 0 0 1.338-1.288v-6.5z" transform="translate(-7.528 -5.833)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4188">
+            <g data-name="Group 4187">
+                <path data-name="Path 8938" d="M20.322 3.552a1.359 1.359 0 0 0-1.722-.77l-3.826 1.335 1.3 3.2 5.012-1.748z" transform="translate(-6.03 -.866)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4190">
+            <g data-name="Group 4189">
+                <path data-name="Path 8939" d="M6.3 7.087 2.546 8.4a1.272 1.272 0 0 0-.8 1.65l.766 2.017 5.088-1.78z" transform="translate(-.077 -2.954)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4192">
+            <g data-name="Group 4191">
+                <path data-name="Path 8940" d="m12.521 5.969-.842.294 1.315 3.2.842-.294z" transform="translate(-4.625 -2.422)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4194">
+            <g data-name="Group 4193">
+                <path data-name="Path 8941" d="M15.37.338A1.867 1.867 0 0 0 13.6.137a1.744 1.744 0 0 0-1.1 1.349l-.151.89.958-.334.079-.429a.882.882 0 0 1 .556-.684.947.947 0 0 1 .9.1.712.712 0 0 1 .326.362L16 1.1a1.559 1.559 0 0 0-.63-.762z" transform="translate(-4.929 .424)" style="fill:#9867d2"/>
+            </g>
+        </g>
+        <g data-name="Group 4196">
+            <g data-name="Group 4195">
+                <path data-name="Path 8942" d="M7.844 3.126A1.862 1.862 0 0 0 6.1 2.769a1.761 1.761 0 0 0-1.224 1.246 1.661 1.661 0 0 0 .077 1.031l.836-.291a.834.834 0 0 1-.043-.534.893.893 0 0 1 .62-.632.944.944 0 0 1 .885.181l.4.337.958-.334z" transform="translate(-1.514 -.857)" style="fill:#9867d2"/>
+            </g>
+        </g>
+    </g>
+</svg>

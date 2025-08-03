@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="54" viewBox="0 0 100 54">
+    <defs>
+        <clipPath id="kjcrhgbyba">
+            <path data-name="Rectangle 360" transform="translate(.322 .408)" style="stroke:#707070;fill:#69a9eb" d="M0 0h27v27H0z"/>
+        </clipPath>
+    </defs>
+    <g data-name="Group 12143" transform="translate(-256 -561)">
+        <rect data-name="Rectangle 4108" width="100" height="54" rx="10" transform="translate(256 561)" style="fill:#f0f6fd"/>
+        <g data-name="Mask Group 149" transform="translate(292.678 574.592)" style="clip-path:url(#kjcrhgbyba)">
+            <path data-name="Path 4934" d="M22.158 18.055a.976.976 0 0 0 1.635 1.066 15.3 15.3 0 0 0 0-16.678.976.976 0 0 0-1.635 1.066 13.346 13.346 0 0 1 0 14.547z" transform="translate(.912 -2)" style="fill:#69a9eb"/>
+            <path data-name="Path 4935" d="M5.823 2.158a.976.976 0 0 1 .284 1.35 13.346 13.346 0 0 0 0 14.547.976.976 0 0 1-1.635 1.066 15.3 15.3 0 0 1 0-16.678.976.976 0 0 1 1.351-.285z" transform="translate(-1.856 -2)" style="fill:#69a9eb"/>
+            <path data-name="Path 4936" d="M8.414 6.973a.976.976 0 1 0-1.585-1.138 7.484 7.484 0 0 0 0 8.718.976.976 0 1 0 1.585-1.138 5.532 5.532 0 0 1 0-6.442z" transform="translate(-1.381 -1.525)" style="fill:#69a9eb"/>
+            <path data-name="Path 4937" d="M19.9 13.415a.976.976 0 1 0 1.585 1.138 7.484 7.484 0 0 0 0-8.718.976.976 0 0 0-1.585 1.138 5.532 5.532 0 0 1 0 6.442z" transform="translate(.596 -1.525)" style="fill:#69a9eb"/>
+            <path data-name="Path 4938" d="M14.228 2.571A4.228 4.228 0 0 0 10 6.8v6.5a4.228 4.228 0 0 0 8.457 0V6.8a4.228 4.228 0 0 0-4.229-4.229z" transform="translate(-.749 -1.921)" style="fill:#69a9eb"/>
+            <path data-name="Path 4939" d="M10.809 16.119a.976.976 0 0 0-1.952 0v.651a3.578 3.578 0 0 0 3.578 3.578h.976v5.2h-2.277a.976.976 0 0 0 0 1.952h6.505a.976.976 0 0 0 0-1.952h-2.277v-5.2h.976a3.578 3.578 0 0 0 3.578-3.578v-.651a.976.976 0 0 0-1.952 0v.651a1.626 1.626 0 0 1-1.626 1.63h-3.9a1.626 1.626 0 0 1-1.626-1.626z" transform="translate(-.907 -.181)" style="fill:#69a9eb"/>
+        </g>
+    </g>
+</svg>

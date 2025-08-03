@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="54" viewBox="0 0 100 54">
+    <g data-name="Group 12145" transform="translate(-19 -561)">
+        <rect data-name="Rectangle 4107" width="100" height="54" rx="10" transform="translate(19 561)" style="fill:#f8effb"/>
+        <g data-name="Group 1582">
+            <g data-name="Group 1581">
+                <path data-name="Path 4954" d="M15.6 183.58a2.7 2.7 0 0 0 2.691 2.691h22.937a2.7 2.7 0 0 0 2.691-2.691v-9.91H15.6zm10.73-3.61v-3.052a.874.874 0 0 1 .1-.394.8.8 0 0 1 1.083-.3l2.658 1.542 2.625 1.509a.644.644 0 0 1 .3.3.772.772 0 0 1-.3 1.083l-2.596 1.511-.033.033-2.592 1.509a.753.753 0 0 1-.459.131.8.8 0 0 1-.788-.788v-3.084z" transform="translate(39.68 413.826)" style="fill:#d169eb"/>
+                <path data-name="Path 4955" d="m190.672 42.867 3.61-4.4-3.839.361-3.642 4.43z" transform="translate(-117.476 537.935)" style="fill:#d169eb"/>
+                <path data-name="Path 4956" d="m110.672 50.5 3.642-4.43-3.872.394-3.642 4.4z" transform="translate(-44.039 530.959)" style="fill:#d169eb"/>
+                <path data-name="Path 4957" d="m274.013 37.349-.164-1.575a2.489 2.489 0 0 0-2.691-2.231l-1.116.1-3.642 4.43z" transform="translate(-190.546 542.469)" style="fill:#d169eb"/>
+                <path data-name="Path 4958" d="M20.3 57.548v1.182l2.33-.23 3.642-4.43-6.366.623A2.426 2.426 0 0 0 18 55.94h.722a1.563 1.563 0 0 1 1.578 1.608z" transform="translate(37.477 523.615)" style="fill:#d169eb"/>
+                <path data-name="Path 4959" d="m115.141 117.706-4.041-4.036h-3.9l4.069 4.036z" transform="translate(-44.406 468.904)" style="fill:#d169eb"/>
+                <path data-name="Path 4960" d="M18.094 113.67v1.247a1.611 1.611 0 0 1-1.608 1.608H15.6v1.181h8.893l-4.069-4.036z" transform="translate(39.68 468.904)" style="fill:#d169eb"/>
+                <path data-name="Path 4961" d="m195.508 117.706-4.036-4.036H187.6l4.036 4.036z" transform="translate(-118.21 468.904)" style="fill:#d169eb"/>
+                <path data-name="Path 4962" d="m267.6 113.67 4.069 4.036h3.577v-4.036z" transform="translate(-191.647 468.904)" style="fill:#d169eb"/>
+                <path data-name="Path 4963" d="M2.789 92.15v-2.658a.623.623 0 0 0-.623-.623H.623a.623.623 0 0 0-.623.623v2.658a.623.623 0 0 0 .623.623h1.543a.623.623 0 0 0 .623-.623z" transform="translate(54 491.671)" style="fill:#d169eb"/>
+            </g>
+        </g>
+    </g>
+</svg>
